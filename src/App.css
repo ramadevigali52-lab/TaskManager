@@ -1,0 +1,14 @@
+.container{max-width:650px;margin:20px auto;padding:20px;font-family:sans-serif}
+.form,.controls,.tabs{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0}
+input,select,button{padding:8px;border-radius:6px;border:1px solid #ccc}
+button{cursor:pointer;background:#111;color:#fff}
+.tabs button{background:#eee;color:#000}
+.tabs .active{background:#111;color:#fff}
+.task{display:flex;gap:10px;align-items:center;border:1px solid #eee;padding:10px;border-radius:8px;margin-bottom:8px}
+.task.done span{text-decoration:line-through;color:gray}
+.badge{padding:2px 8px;border-radius:20px;font-size:12px}
+.High{background:#ffdddd}.Medium{background:#fff3cd}.Low{background:#d4edda}
+.overdue{color:red;font-weight:bold}
+.err{color:red;width:100%}
+.center{text-align:center;margin-top:100px}
+@media(max-width:375px){.container{padding:10px}.task{flex-wrap:wrap}}
